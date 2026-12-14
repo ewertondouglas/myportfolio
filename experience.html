@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experience | Ewerton Douglas de Santana Calado</title>
+  <meta name="description" content="Full-stack engineering roles at Devsorb, CI&amp;T, Accenture, Incognia and CESAR, from 2014 to the present.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-experience">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html" aria-label="Ewerton Calado, home"><svg class="icon i-code" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><span>Ewerton Calado</span></a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="experience.html" aria-current="page">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+      </nav>
+      <a class="btn contact-btn" href="contact.html"><svg class="icon i-mail" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="4.3" width="19.6" height="15.4" rx="2.7"/><path d="m3.2 6 7.4 5.6c.9.7 1.9.7 2.8 0L20.8 6"/></svg> Contact</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro wash">
+      <div class="wrap">
+        <h1>Work experience</h1>
+        <p>I’ve spent 12 years building production software, including eight years delivering products for US clients through consultancies.</p>
+      </div>
+    </section>
+    <div class="wrap">
+      <ol class="timeline">
+        <li class="job" id="devsorb">
+        <div class="job-period">
+          <span>Oct 2023 – Present</span>
+          <span><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.9-8 12-8 12s-8-6.1-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg> Remote</span>
+          <a class="text-link" href="projects.html#support-assistant">View project <svg class="icon i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+        <article class="job-card">
+          <h2>Devsorb</h2>
+          <p class="position">Senior Software Engineer</p>
+          <ul class="tags" aria-label="Tools and technologies"><li>Python</li><li>TypeScript</li><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>OpenTelemetry</li><li>AWS ECS</li></ul>
+          <ul class="accomplishments"><li>I led a seven-person squad that built an LLM support assistant for a US SaaS client serving about 40,000 business users. I owned the React and TypeScript interface, FastAPI services, retrieval logic and deployment on AWS ECS.</li>
+            <li>I review 15–20 Python and TypeScript pull requests a week for correctness, completeness, security and performance. AI-assisted changes averaged about nine findings per review versus five for handwritten code, often involving missing error handling or authorization checks.</li></ul>
+          <details>
+            <summary><span class="expand">Show 6 more highlights</span><span class="collapse">Show fewer highlights</span><svg class="icon i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7v14"/></svg></summary>
+            <ul class="accomplishments"><li>I wrote the client’s Python style guide and review checklist, then automated checks with Ruff, ESLint and mypy in GitHub Actions so reviewers could focus on logic, API contracts and maintainability.</li>
+            <li>I traced requests from React through FastAPI to PostgreSQL and external services with OpenTelemetry. Coverage rose from roughly 35% to 88%, and mean time to resolution fell about 31%. I diagnosed a JWT refresh race and SQLAlchemy pool exhaustion, documenting both incidents and adding regression tests.</li>
+            <li>I used LangGraph to coordinate retrieval, model calls and tool execution. I combined pgvector search with relational queries to ground answers in the right tickets and documents, and used Pydantic to define API contracts for the TypeScript client.</li>
+            <li>I built a 1,400-case evaluation suite using rubrics and pairwise comparisons. A coding track ran model-generated Python and TypeScript patches against hidden tests in GitHub Actions.</li>
+            <li>I fine-tuned Llama 3 8B with LoRA on about 12,000 curated examples over two rounds, raising the internal benchmark pass rate from 61% to 78%. Batched serving with vLLM cut cost per request by 35%.</li>
+            <li>I took over a healthcare analytics application, migrated it from Angular 10 to 17 with a NestJS backend and added Playwright tests. Unit test coverage rose from 38% to 86%.</li></ul>
+          </details>
+        </article>
+      </li>
+      <li class="job" id="cit">
+        <div class="job-period">
+          <span>Jul 2021 – Sep 2023</span>
+          <span><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.9-8 12-8 12s-8-6.1-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg> Remote</span>
+          <a class="text-link" href="projects.html#loyalty">View project <svg class="icon i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+        <article class="job-card">
+          <h2>CI&amp;T</h2>
+          <p class="position">Senior Software Engineer</p>
+          <ul class="tags" aria-label="Tools and technologies"><li>React</li><li>TypeScript</li><li>Django</li><li>PostgreSQL</li><li>Kafka</li><li>Pact</li><li>Terraform</li></ul>
+          <ul class="accomplishments"><li>I built a US loyalty platform with React, TypeScript, Django REST APIs and Kafka for about two million monthly active users at campaign peaks. I led the split into domain services, documented API contracts and data ownership, and wrote Terraform modules for repeatable AWS ECS and RDS environments.</li>
+            <li>I cut p95 API latency from 820 ms to 310 ms by profiling endpoints, tuning PostgreSQL queries and indexes, caching promotion lookups in Redis and moving reward calculations to Celery workers.</li></ul>
+          <details>
+            <summary><span class="expand">Show 4 more highlights</span><span class="collapse">Show fewer highlights</span><svg class="icon i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7v14"/></svg></summary>
+            <ul class="accomplishments"><li>I introduced test-driven development and Pact contract tests across three squads. Regression incidents fell by about half over two quarters. After a deployment dropped Kafka events, I added smoke tests, automatic rollback and consumer lag alerts.</li>
+            <li>I took over two undocumented services from a departing vendor. I traced redemption requests from React through Node.js to PostgreSQL and wrote architecture notes and characterization tests before changing behavior.</li>
+            <li>I shipped a GPT-3.5 catalog description generator with versioned prompts, a React review queue and A/B tests against copywriter output.</li>
+            <li>I conducted about 60 technical interviews and mentored four developers through promotion to senior by pairing on debugging and code review.</li></ul>
+          </details>
+        </article>
+      </li>
+      <li class="job" id="accenture">
+        <div class="job-period">
+          <span>Jan 2019 – Jun 2021</span>
+          <span><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.9-8 12-8 12s-8-6.1-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg> Hybrid</span>
+
+        </div>
+        <article class="job-card">
+          <h2>Accenture</h2>
+          <p class="position">Senior Software Engineer</p>
+          <ul class="tags" aria-label="Tools and technologies"><li>Node.js</li><li>NestJS</li><li>Python</li><li>React</li><li>RabbitMQ</li><li>PostgreSQL</li><li>Kubernetes</li></ul>
+          <ul class="accomplishments"><li>I built event-driven ordering services for a US retailer using Node.js, NestJS, Python and PostgreSQL. We released to Kubernetes several times a week.</li>
+            <li>I traced failed orders from browser checkout through NestJS and RabbitMQ to a legacy inventory system. I fixed duplicate deliveries in inherited integration code with idempotency keys and added replay tests.</li></ul>
+          <details>
+            <summary><span class="expand">Show 3 more highlights</span><span class="collapse">Show fewer highlights</span><svg class="icon i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7v14"/></svg></summary>
+            <ul class="accomplishments"><li>I owned the retail test strategy, including QA sign-off criteria, Cypress end-to-end tests and shared Docker environments. I led reviews to standardize API versioning, error responses and message schemas.</li>
+            <li>I wrote a security baseline covering OAuth2/OIDC, secrets handling, dependency scanning and threat modeling. Two other client teams adopted it.</li>
+            <li>I built an Airflow and Python pipeline, data models and React dashboards for a Brazilian bank’s credit operations team. Staff could inspect model inputs and outcomes daily, and each retraining run included automated quality checks against configurable thresholds.</li></ul>
+          </details>
+        </article>
+      </li>
+      <li class="job" id="incognia">
+        <div class="job-period">
+          <span>Jul 2016 – Dec 2018</span>
+          <span><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.9-8 12-8 12s-8-6.1-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg> On-site</span>
+
+        </div>
+        <article class="job-card">
+          <h2>Incognia</h2>
+          <p class="position">Full Stack Developer</p>
+          <ul class="tags" aria-label="Tools and technologies"><li>React</li><li>Redux</li><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>Docker</li><li>AWS</li></ul>
+          <ul class="accomplishments"><li>I built a campaign management application for advertisers and operations teams with React, Redux and Flask REST APIs. I designed the PostgreSQL campaign and audience models and wrote SQLAlchemy migrations.</li>
+            <li>I debugged partial saves that left the Redux store out of sync with API responses.</li></ul>
+          <details>
+            <summary><span class="expand">Show 3 more highlights</span><span class="collapse">Show fewer highlights</span><svg class="icon i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7v14"/></svg></summary>
+            <ul class="accomplishments"><li>I built reporting endpoints that aggregated and cached data from a platform processing billions of events a month. Reports that previously timed out returned in seconds.</li>
+            <li>I containerized services with Docker and moved deployments to AWS with continuous integration, cutting release time from half a day to under an hour and giving each branch an isolated test environment.</li>
+            <li>I wrote a public SDK documentation portal and an integration test suite that ran against every SDK release.</li></ul>
+          </details>
+        </article>
+      </li>
+      <li class="job" id="cesar">
+        <div class="job-period">
+          <span>Feb 2014 – Jun 2016</span>
+          <span><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.9-8 12-8 12s-8-6.1-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg> Remote</span>
+
+        </div>
+        <article class="job-card">
+          <h2>CESAR, Centro de Estudos e Sistemas Avançados do Recife</h2>
+          <p class="position">Software Developer</p>
+          <ul class="tags" aria-label="Tools and technologies"><li>Python</li><li>Django</li><li>Java</li><li>Spring</li><li>AngularJS</li><li>MySQL</li><li>Jenkins</li></ul>
+          <ul class="accomplishments"><li>I joined several client teams mid-project, using tests and commit history to learn unfamiliar codebases. I built features in Python and Django, Java and Spring, jQuery and AngularJS.</li>
+            <li>I implemented Spring REST endpoints and MySQL data models for a fleet maintenance module. I fixed stale records on AngularJS screens by tracing Hibernate lazy loading and transaction boundaries.</li></ul>
+          <details>
+            <summary><span class="expand">Show 3 more highlights</span><span class="collapse">Show fewer highlights</span><svg class="icon i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7v14"/></svg></summary>
+            <ul class="accomplishments"><li>I traced Django login failures to a corporate proxy that stripped headers required for CSRF checks. I documented the authentication flow for developers setting up local environments.</li>
+            <li>I wrote unit and integration tests, release test plans and QA checklists, and fixed defects flagged in code review before release.</li>
+            <li>I built Python tools to automate tests and summarize Jenkins build results so teams could check release status without reading raw logs.</li></ul>
+          </details>
+        </article>
+      </li>
+      </ol>
+      <a class="text-link" href="skills.html#education">Education and certifications <svg class="icon i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+    <div class="wrap"><section class="cta">
+      <div><h2>Let’s work together</h2>
+        <p>I’m available for remote full-stack engineering and AI code review.</p>
+      </div>
+      <a class="btn" href="contact.html">Get in touch <svg class="icon i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </section></div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© Ewerton Douglas de Santana Calado</span>
+      <div class="footer-links">
+        <a href="mailto:ewerton.douglas203@outlook.com">Email <svg class="icon i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="https://www.linkedin.com/in/ewerton-douglas203/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="#top">Back to top <svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

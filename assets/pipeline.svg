@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" font-family="Arial, sans-serif">
+  <title>Tracing a request from React to PostgreSQL</title>
+  <desc>OpenTelemetry connects a browser request to its FastAPI service and PostgreSQL query.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2=".65">
+      <stop stop-color="#daefff"/><stop offset="1" stop-color="#dcf7f6"/>
+    </linearGradient>
+    <pattern id="points" width="17" height="17" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#449fc8" opacity=".26"/>
+    </pattern>
+    <filter id="soft" x="-20%" width="140%" y="-25%" height="165%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#325b80" flood-opacity=".12"/>
+    </filter>
+    <g id="node">
+      <rect width="136" height="119" rx="16" fill="white" filter="url(#soft)"/>
+    </g>
+    <g id="arrow" stroke="#4673ba" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 0h52m-7-7 7 7-7 7"/>
+    </g>
+  </defs>
+  <path fill="url(#surface)" d="M0 0h640v280H0z"/>
+  <path fill="url(#points)" d="M0 0h640v280H0z"/>
+  <g fill="none" stroke="#469db8" stroke-width="2.5" stroke-dasharray="4 6">
+    <path d="M112 154v51a15 15 0 0 0 15 15h388a13 13 0 0 0 13-13v-53M320 154v60"/>
+  </g>
+  <use href="#node" x="44" y="41"/>
+  <use href="#node" x="252" y="41"/>
+  <use href="#node" x="460" y="41"/>
+  <use href="#arrow" x="190" y="100"/>
+  <use href="#arrow" x="398" y="100"/>
+  <g transform="translate(112 87)" fill="none" stroke="#048cbf" stroke-width="2.7">
+    <circle r="5" fill="#048cbf" stroke="none"/>
+    <ellipse rx="28" ry="10"/>
+    <ellipse rx="28" ry="10" transform="rotate(60)"/>
+    <ellipse rx="28" ry="10" transform="rotate(120)"/>
+  </g>
+  <circle cx="320" cy="87" r="25" fill="#009887"/>
+  <path fill="#fff" d="m324 67-18 23h12l-3 17 19-24h-12z"/>
+  <g fill="#e5efff" stroke="#285ea9" stroke-width="3" stroke-linecap="round">
+    <path d="M506 72v31c0 11 44 11 44 0V72z"/>
+    <ellipse cx="528" cy="72" rx="22" ry="8.5"/>
+    <path d="M506 87c0 11 44 11 44 0"/>
+  </g>
+  <g text-anchor="middle" font-weight="bold" fill="#183155" font-size="19">
+    <text x="112" y="139">React</text>
+    <text x="320" y="139">FastAPI</text>
+    <text x="528" y="139">PostgreSQL</text>
+  </g>
+  <rect x="192" y="196" width="256" height="48" rx="24" fill="#16345e"/>
+  <path d="M212 220h7l5-10 6 19 5-13 3 4h7" fill="none" stroke="#56e1df" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="257" y="226" fill="#fff" font-size="17" font-weight="bold">OpenTelemetry trace</text>
+</svg>

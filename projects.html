@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Ewerton Douglas de Santana Calado</title>
+  <meta name="description" content="Case studies in AI evaluation, code review, distributed tracing, API performance and modernization at Devsorb and CI&amp;T.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-projects">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html" aria-label="Ewerton Calado, home"><svg class="icon i-code" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><span>Ewerton Calado</span></a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="skills.html">Skills</a>
+      </nav>
+      <a class="btn contact-btn" href="contact.html"><svg class="icon i-mail" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="4.3" width="19.6" height="15.4" rx="2.7"/><path d="m3.2 6 7.4 5.6c.9.7 1.9.7 2.8 0L20.8 6"/></svg> Contact</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro wash">
+      <div class="wrap">
+        <h1>Projects</h1>
+        <p>Five engineering projects, from testing AI-generated patches to finding the cause of production failures across the stack.</p>
+      </div>
+    </section>
+    <div class="wrap">
+      <nav class="project-links" aria-label="Jump to a project">
+        <a href="#support-assistant">Support assistant</a>
+        <a href="#request-tracing">Request tracing</a>
+        <a href="#ai-review">AI code review</a>
+        <a href="#loyalty">Loyalty platform</a>
+        <a href="#healthcare">Angular migration</a>
+      </nav>
+      <article class="case" id="support-assistant">
+        <div class="case-graphic">
+          <img src="assets/dashboard.svg" alt="" width="640" height="280">
+          <ul class="tags" aria-label="Tools and technologies"><li>React</li><li>TypeScript</li><li>FastAPI</li><li>LangChain</li><li>pgvector</li><li>LoRA</li><li>vLLM</li></ul>
+        </div>
+        <div class="case-copy">
+          <div class="case-meta"><span>Project 01</span><a href="experience.html#devsorb">Devsorb <svg class="icon i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+          <h2>LLM support assistant</h2>
+          <dl class="story">
+            <dt>Problem</dt><dd>A US SaaS client serving about 40,000 business users needed a support assistant that could cite the right tickets and documents.</dd>
+            <dt>My approach</dt><dd>I led a seven-person team and built the React interface and FastAPI services. I combined vector search with relational queries, then fine-tuned Llama 3 8B on about 12,000 curated examples. I used a 1,400-case suite to evaluate accuracy, clarity, relevance and safety.</dd>
+            <dt>Impact</dt><dd>Two rounds of fine-tuning raised the internal benchmark pass rate from 61% to 78%. Batching requests with vLLM cut cost per request by 35%.</dd>
+          </dl>
+        </div>
+      </article>
+      <article class="case" id="request-tracing">
+        <div class="case-graphic">
+          <img src="assets/pipeline.svg" alt="" width="640" height="280">
+          <ul class="tags" aria-label="Tools and technologies"><li>OpenTelemetry</li><li>React</li><li>FastAPI</li><li>JWT</li><li>SQLAlchemy</li><li>PostgreSQL</li></ul>
+        </div>
+        <div class="case-copy">
+          <div class="case-meta"><span>Project 02</span><a href="experience.html#devsorb">Devsorb <svg class="icon i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+          <h2>End-to-end request tracing</h2>
+          <dl class="story">
+            <dt>Problem</dt><dd>Users were losing sessions, and database connections ran out under load. With roughly 35% trace coverage, it was difficult to follow a failing request across services.</dd>
+            <dt>My approach</dt><dd>I propagated trace context from React through FastAPI to PostgreSQL and third-party integrations. I isolated a race condition in JWT refresh and traced connection failures to an exhausted SQLAlchemy pool. I documented both incidents and added regression tests.</dd>
+            <dt>Impact</dt><dd>Trace coverage rose to 88%. Mean time to resolution fell by about 31%.</dd>
+          </dl>
+        </div>
+      </article>
+      <article class="case" id="ai-review">
+        <div class="case-graphic">
+          <div class="comparison" aria-hidden="true">
+            <div class="chart-panel">
+              <strong>Review findings per pull request</strong>
+              <div class="chart-row"><span>Handwritten</span><b>~5</b><div class="bar"></div></div>
+              <div class="chart-row"><span>AI-assisted</span><b>~9</b><div class="bar"></div></div>
+            </div>
+          </div>
+          <ul class="tags" aria-label="Tools and technologies"><li>Python</li><li>TypeScript</li><li>Ruff</li><li>ESLint</li><li>mypy</li><li>GitHub Actions</li></ul>
+        </div>
+        <div class="case-copy">
+          <div class="case-meta"><span>Project 03</span><a href="experience.html#devsorb">Devsorb <svg class="icon i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+          <h2>Reviewing AI-generated code</h2>
+          <dl class="story">
+            <dt>Problem</dt><dd>AI-assisted pull requests often missed error paths and authorization checks. Reviewers also had to check routine formatting and style issues.</dd>
+            <dt>My approach</dt><dd>I wrote the Python style guide and a checklist for readability, reuse, maintainability, security and stability. I automated linting and type checks. For model evaluation, I ran generated Python and TypeScript patches against hidden tests in GitHub Actions.</dd>
+            <dt>Impact</dt><dd>With routine checks automated, reviewers could focus on behavior and API contracts. In the 15–20 pull requests I review each week, AI-assisted changes averaged about nine findings versus five for handwritten changes.</dd>
+          </dl>
+        </div>
+      </article>
+      <article class="case" id="loyalty">
+        <div class="case-graphic">
+          <div class="comparison" aria-hidden="true">
+            <div class="chart-panel">
+              <strong>API latency at the 95th percentile</strong>
+              <div class="chart-row"><span>Before</span><b>820 ms</b><div class="bar"></div></div>
+              <div class="chart-row"><span>After</span><b>310 ms</b><div class="bar"></div></div>
+            </div>
+          </div>
+          <ul class="tags" aria-label="Tools and technologies"><li>React</li><li>Django</li><li>PostgreSQL</li><li>Redis</li><li>Celery</li><li>Pact</li></ul>
+        </div>
+        <div class="case-copy">
+          <div class="case-meta"><span>Project 04</span><a href="experience.html#cit">CI&amp;T <svg class="icon i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+          <h2>Loyalty platform performance</h2>
+          <dl class="story">
+            <dt>Problem</dt><dd>At campaign peaks, a US promotions platform served about two million monthly active users. Its p95 API latency reached 820 ms.</dd>
+            <dt>My approach</dt><dd>I profiled the Django endpoints behind the React frontend, tuned PostgreSQL queries and indexes, cached promotion lookups in Redis and moved reward calculations to Celery. I also introduced Pact tests across three squads to catch breaking API changes in CI.</dd>
+            <dt>Impact</dt><dd>The p95 response time fell from 820 ms to 310 ms. Regression incidents fell by about half over two quarters after we introduced test-driven development and contract testing.</dd>
+          </dl>
+        </div>
+      </article>
+      <article class="case" id="healthcare">
+        <div class="case-graphic">
+          <div class="comparison" aria-hidden="true">
+            <div class="chart-panel">
+              <strong>Unit test coverage</strong>
+              <div class="chart-row"><span>Before</span><b>38%</b><div class="bar"></div></div>
+              <div class="chart-row"><span>After</span><b>86%</b><div class="bar"></div></div>
+            </div>
+          </div>
+          <ul class="tags" aria-label="Tools and technologies"><li>Angular 10–17</li><li>TypeScript</li><li>NestJS</li><li>Playwright</li></ul>
+        </div>
+        <div class="case-copy">
+          <div class="case-meta"><span>Project 05</span><a href="experience.html#devsorb">Devsorb <svg class="icon i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+          <h2>Healthcare analytics migration</h2>
+          <dl class="story">
+            <dt>Problem</dt><dd>A client needed to modernize an existing Angular 10 analytics application. Unit tests covered just 38% of the code.</dd>
+            <dt>My approach</dt><dd>I learned the architecture of the client’s existing repositories, migrated the application to Angular 17 with a NestJS backend and added Playwright end-to-end tests.</dd>
+            <dt>Impact</dt><dd>Unit test coverage rose from 38% to 86%, alongside new browser tests for the migrated application.</dd>
+          </dl>
+        </div>
+      </article>
+    </div>
+    <div class="wrap"><section class="cta">
+      <div><h2>Let’s work together</h2>
+        <p>I’m available for remote full-stack engineering and AI code review.</p>
+      </div>
+      <a class="btn" href="contact.html">Get in touch <svg class="icon i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </section></div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© Ewerton Douglas de Santana Calado</span>
+      <div class="footer-links">
+        <a href="mailto:ewerton.douglas203@outlook.com">Email <svg class="icon i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="https://www.linkedin.com/in/ewerton-douglas203/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon i-out" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="#top">Back to top <svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
