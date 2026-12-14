@@ -20,7 +20,7 @@ Use **Show more highlights** under each employer to read the full work history. 
 | `skills.html` | Technical skills, leadership, education and certifications |
 | `contact.html` | Availability, location, email, phone and LinkedIn |
 | `assets/style.css` | Shared styling, responsive layouts, print styles and the embedded Inter font |
-| `assets/profile-photo.png` | Original square avatar displayed in a circular frame |
+| `assets/profile-photo.png` | Laptop illustration displayed in the circular homepage frame |
 | `assets/dashboard.svg` | Benchmark pass rates and reduction in cost per request |
 | `assets/pipeline.svg` | Distributed tracing from React through FastAPI to PostgreSQL |
 | `assets/favicon.svg` | Browser tab icon |
@@ -39,5 +39,5 @@ The published site will display the email address and phone number publicly. Rev
 
 - Update availability in `contact.html` and the availability text on the homepage and closing sections when it changes.
 - Search all five HTML files when changing contact details. Each page has its own footer.
-- Replace the avatar with another square PNG using the same filename. Update the image description in `index.html` to match.
+- To change the homepage illustration, use a square PNG with the same filename. Update the image dimensions and description in `index.html` to match.
 - Edit the color variables at the top of `assets/style.css` to adjust the palette. The [Inter](https://github.com/rsms/inter) font and its SIL Open Font License are embedded at the end of that stylesheet.
